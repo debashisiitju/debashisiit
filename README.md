@@ -33,8 +33,9 @@
 
 ## Contact
 
-- LinkedIn: https://www.linkedin.com/in/your-profile  
-- Email: your.email@example.com  
+- LinkedIn: https://www.linkedin.com/in/debashiskumardeyiit  
+- Email: debashisiitju@example.com
+- Orchid ID: https://orcid.org/my-orcid?orcid=0009-0004-0040-2648
 
 ---
 
